@@ -1,0 +1,13 @@
+# Build results
+bin/
+obj/
+dist/
+.vs/
+*.user
+*.suo
+
+# Local single-file build output — release binaries are attached to GitHub Releases
+/ZapretManager.exe
+
+# Local desktop guide — README.md is the repository documentation
+/README.txt
